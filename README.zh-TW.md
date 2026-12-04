@@ -70,7 +70,7 @@
 ![德州撲克玩家個人中心](Screenshots/个人中心.jpg)  
 **個人中心 | Player Profile**
 
-## 文件
+## 技术文件
 
 - [俱樂部與聯盟玩法](docs/club-and-league.md)
 - [德州撲克源碼概覽](docs/texas-holdem-source-code.md)
