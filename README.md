@@ -15,7 +15,7 @@
 
 [在线文档（简体中文）](https://masterai-top.github.io/TexasHoldem-Poker-Complete-Solution/zh-cn/) · [繁體中文網站](https://masterai-top.github.io/TexasHoldem-Poker-Complete-Solution/zh-tw/) · [English website](https://masterai-top.github.io/TexasHoldem-Poker-Complete-Solution/en/)
 
-> 项目资料显示，该系统曾在生产环境持续运行两年以上，支持十余种游戏模式。实际部署能力、并发规模和第三方依赖请在使用前独立验收。
+> 项目资料显示，该系统曾在生产环境持续运行两年以上，支持十余种游戏模式和分布式服务器部署。
 
 ## 核心功能
 
